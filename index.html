@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaveenkumar I — Software Developer Portfolio</title>
+<meta name="description" content="Kaveenkumar I — MCA student and full-stack developer specializing in Java, Spring Boot, SQL and web development. View projects, skills, education and certifications.">
+<meta name="keywords" content="Kaveenkumar, Java Developer, Spring Boot, Full Stack Developer, MCA, Erode, Portfolio">
+<meta name="author" content="Kaveenkumar I">
+<meta name="theme-color" content="#0B1220">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Kaveenkumar I — Software Developer Portfolio">
+<meta property="og:description" content="MCA student and full-stack developer specializing in Java, Spring Boot, SQL and web development.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/images/profile-formal-sm.jpg">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== Loading Screen ===== -->
+<div id="loader" class="loader" aria-hidden="true">
+  <div class="loader__term">
+    <span class="loader__prompt">$</span>
+    <span class="loader__text" id="loaderText"></span><span class="loader__cursor">▌</span>
+  </div>
+</div>
+
+<!-- ===== Scroll progress bar ===== -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ===== Navigation ===== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#home" class="nav__brand">
+      <span class="nav__brand-bracket">&lt;</span>Kaveen<span class="nav__brand-bracket">/&gt;</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks">
+      <a href="#home" class="nav__link active">Home</a>
+      <a href="#about" class="nav__link">About</a>
+      <a href="#skills" class="nav__link">Skills</a>
+      <a href="#education" class="nav__link">Education</a>
+      <a href="#projects" class="nav__link">Projects</a>
+      <a href="#certifications" class="nav__link">Certifications</a>
+      <a href="#achievements" class="nav__link">Achievements</a>
+      <a href="#contact" class="nav__link">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <a class="nav__icon-btn" href="https://github.com/kaveenkumar2004" target="_blank" rel="noopener" aria-label="GitHub profile">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.71 5.4-5.29 5.69.42.36.78 1.07.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
+      </a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+      </button>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__blob hero__blob--1"></div>
+      <div class="hero__blob hero__blob--2"></div>
+      <div class="hero__grid"></div>
+    </div>
+
+    <div class="hero__inner">
+      <div class="hero__copy" data-reveal>
+        <p class="hero__eyebrow">// welcome to my portfolio</p>
+        <h1 class="hero__title">Hi, I'm <span class="grad-text">Kaveenkumar I</span></h1>
+        <div class="hero__typed-row">
+          <span class="hero__typed-prefix">I build</span>
+          <span class="hero__typed" id="typedRole"></span><span class="hero__typed-cursor">|</span>
+        </div>
+        <p class="hero__desc">
+          MCA student and full-stack developer from Erode, Tamil&nbsp;Nadu, passionate about
+          turning real-world problems — especially in agriculture and business operations —
+          into clean, working software with Java, Spring&nbsp;Boot and modern web technology.
+        </p>
+
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="#contact" class="btn btn--ghost">Get In Touch</a>
+        </div>
+
+        <div class="hero__socials">
+          <a href="https://github.com/kaveenkumar2004" target="_blank" rel="noopener" aria-label="GitHub" class="social-pill">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.71 5.4-5.29 5.69.42.36.78 1.07.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
+            GitHub
+          </a>
+          <a href="mailto:kaveenkumar2612@gmail.com" aria-label="Email" class="social-pill">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            Email
+          </a>
+          <a href="#" aria-label="LinkedIn" class="social-pill">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__visual" data-reveal>
+        <div class="hero__photo-frame">
+          <img src="assets/images/profile-desk.jpg" alt="Kaveenkumar I, software developer, working at a desk" class="hero__photo">
+          <div class="hero__photo-glow"></div>
+        </div>
+
+        <div class="terminal-card">
+          <div class="terminal-card__bar">
+            <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+            <span class="terminal-card__title">kaveen@dev:~</span>
+          </div>
+          <div class="terminal-card__body" id="terminalBody">
+            <p><span class="tc-prompt">$</span> whoami</p>
+            <p class="tc-out">kaveenkumar_i</p>
+            <p><span class="tc-prompt">$</span> cat status.txt</p>
+            <p class="tc-out">Pursuing MCA · Open to opportunities</p>
+            <p><span class="tc-prompt">$</span> <span class="tc-blink">_</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <div class="section__inner">
+      <p class="section__eyebrow" data-reveal>about me</p>
+      <h2 class="section__title" data-reveal>The developer behind the code</h2>
+
+      <div class="about__grid">
+        <div class="about__photo-col" data-reveal>
+          <div class="about__photo-wrap">
+            <img src="assets/images/profile-formal-sm.jpg" alt="Kaveenkumar I portrait" class="about__photo">
+          </div>
+          <div class="about__stats">
+            <div class="stat-card">
+              <span class="stat-card__num" data-count="4">0</span>
+              <span class="stat-card__label">Projects Built</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__num" data-count="2">0</span>
+              <span class="stat-card__label">Certifications</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__num" data-count="86">0</span>
+              <span class="stat-card__label">% in B.Sc CS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__copy" data-reveal>
+          <h3>Career Objective</h3>
+          <p>
+            To obtain a challenging position in the IT industry where I can apply my technical
+            skills, problem-solving abilities, and passion for software development to
+            contribute to the growth of an organization — while continuously enhancing my own
+            knowledge and career.
+          </p>
+
+          <h3>What drives me</h3>
+          <p>
+            I'm currently pursuing my <strong>Master of Computer Applications (MCA)</strong> at
+            Nandha Engineering College, Erode, building on a Bachelor's degree in Computer
+            Science. I enjoy building practical, real-world applications — from student and
+            billing management systems to agriculture-focused web tools — using Java, Spring
+            Boot, SQL and modern web technologies.
+          </p>
+
+          <div class="soft-skills">
+            <span class="tag">Self-motivated</span>
+            <span class="tag">Team player</span>
+            <span class="tag">Strong communication</span>
+            <span class="tag">Time management</span>
+            <span class="tag">Confident</span>
+          </div>
+
+          <a href="#contact" class="btn btn--primary btn--sm">Let's Connect</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section section--alt">
+    <div class="section__inner">
+      <p class="section__eyebrow" data-reveal>capabilities</p>
+      <h2 class="section__title" data-reveal>Skills &amp; Technologies</h2>
+
+      <div class="skills__grid">
+        <div class="skills__col" data-reveal>
+          <h3 class="skills__col-title">Technical Skills</h3>
+
+          <div class="skill-bar">
+            <div class="skill-bar__head"><span>Java Programming</span><span class="skill-bar__pct">85%</span></div>
+            <div class="skill-bar__track"><div class="skill-bar__fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__head"><span>SQL / Databases</span><span class="skill-bar__pct">80%</span></div>
+            <div class="skill-bar__track"><div class="skill-bar__fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__head"><span>Spring Boot</span><span class="skill-bar__pct">75%</span></div>
+            <div class="skill-bar__track"><div class="skill-bar__fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__head"><span>HTML / CSS / JavaScript</span><span class="skill-bar__pct">80%</span></div>
+            <div class="skill-bar__track"><div class="skill-bar__fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__head"><span>MongoDB</span><span class="skill-bar__pct">70%</span></div>
+            <div class="skill-bar__track"><div class="skill-bar__fill" data-width="70"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__head"><span>MS Excel</span><span class="skill-bar__pct">78%</span></div>
+            <div class="skill-bar__track"><div class="skill-bar__fill" data-width="78"></div></div>
+          </div>
+        </div>
+
+        <div class="skills__col" data-reveal>
+          <h3 class="skills__col-title">Toolbox</h3>
+          <div class="chip-grid">
+            <span class="chip">Java</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Spring Boot</span>
+            <span class="chip">MongoDB</span>
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">Excel</span>
+            <span class="chip">Git &amp; GitHub</span>
+            <span class="chip">Cisco Packet Tracer</span>
+          </div>
+
+          <h3 class="skills__col-title" style="margin-top:2.5rem">Soft Skills</h3>
+          <div class="chip-grid">
+            <span class="chip chip--alt">Team Work</span>
+            <span class="chip chip--alt">Communication</span>
+            <span class="chip chip--alt">Time Management</span>
+            <span class="chip chip--alt">Self-Motivated</span>
+            <span class="chip chip--alt">Confidence</span>
+          </div>
+
+          <h3 class="skills__col-title" style="margin-top:2.5rem">Languages Known</h3>
+          <div class="chip-grid">
+            <span class="chip chip--outline">English</span>
+            <span class="chip chip--outline">Tamil</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="section">
+    <div class="section__inner">
+      <p class="section__eyebrow" data-reveal>academic journey</p>
+      <h2 class="section__title" data-reveal>Education Timeline</h2>
+
+      <div class="timeline">
+        <div class="timeline__item" data-reveal>
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__date">Aug 2025 — May 2027</span>
+            <h3>Master of Computer Applications (MCA)</h3>
+            <p class="timeline__org">Nandha Engineering College, Erode</p>
+            <p>Currently pursuing with 82%. Strengthening expertise in software development, databases and modern technologies.</p>
+            <span class="timeline__badge">In Progress</span>
+          </div>
+        </div>
+
+        <div class="timeline__item" data-reveal>
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__date">2022 — 2025</span>
+            <h3>B.Sc. Computer Science</h3>
+            <p class="timeline__org">Nandha Arts and Science College, Erode</p>
+            <p>Graduated with 86%. Built a strong foundation in programming, data structures and software development.</p>
+            <span class="timeline__badge timeline__badge--done">Completed</span>
+          </div>
+        </div>
+
+        <div class="timeline__item" data-reveal>
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__date">HSC — 12th Grade</span>
+            <h3>Higher Secondary Certificate</h3>
+            <p class="timeline__org">Sivasakthi Matric Higher Secondary School</p>
+            <p>Completed with 77%. Built a strong academic foundation in mathematics and computer science.</p>
+            <span class="timeline__badge timeline__badge--done">Completed</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section section--alt">
+    <div class="section__inner">
+      <p class="section__eyebrow" data-reveal>selected work</p>
+      <h2 class="section__title" data-reveal>Projects</h2>
+      <p class="section__sub" data-reveal>A few things I've designed, built and shipped — spanning backend systems, full-stack apps and agri-tech tools.</p>
+
+      <div class="project-grid">
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__top">
+            <span class="project-card__icon">🎓</span>
+            <div class="project-card__links">
+              <a href="https://github.com/kaveenkumar2004" target="_blank" rel="noopener" aria-label="View on GitHub" class="icon-link">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.71 5.4-5.29 5.69.42.36.78 1.07.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>Student Management System</h3>
+          <p>Manages student records — add, update, delete and retrieve details — with Java handling backend logic and SQL for persistent data storage.</p>
+          <div class="project-card__tags"><span>Java</span><span>SQL</span></div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__top">
+            <span class="project-card__icon">🛒</span>
+            <div class="project-card__links">
+              <a href="https://github.com/kaveenkumar2004" target="_blank" rel="noopener" aria-label="View on GitHub" class="icon-link">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.71 5.4-5.29 5.69.42.36.78 1.07.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>E-Commerce Website</h3>
+          <p>Full-stack e-commerce application with user authentication, product management, order processing and a payment workflow.</p>
+          <div class="project-card__tags"><span>Spring Boot</span><span>MongoDB</span></div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__top">
+            <span class="project-card__icon">🧾</span>
+            <div class="project-card__links">
+              <a href="https://github.com/kaveenkumar2004" target="_blank" rel="noopener" aria-label="View on GitHub" class="icon-link">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.71 5.4-5.29 5.69.42.36.78 1.07.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>Smart Billing System</h3>
+          <p>Freelance build featuring invoice generation, customer management, product tracking and payment record maintenance to streamline billing.</p>
+          <div class="project-card__tags"><span>Spring Boot</span><span>Freelance</span></div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__top">
+            <span class="project-card__icon">🌾</span>
+            <div class="project-card__links">
+              <a href="https://github.com/kaveenkumar2004" target="_blank" rel="noopener" aria-label="View on GitHub" class="icon-link">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.71 5.4-5.29 5.69.42.36.78 1.07.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>Agri ChatBot</h3>
+          <p>Interactive chatbot giving farmers information on crops, fertilizers, weather updates and farming techniques through a simple web interface.</p>
+          <div class="project-card__tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+
+        <article class="project-card project-card--featured" data-reveal>
+          <div class="project-card__top">
+            <span class="project-card__icon">🏆</span>
+            <div class="project-card__links">
+              <a href="https://github.com/kaveenkumar2004" target="_blank" rel="noopener" aria-label="View on GitHub" class="icon-link">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.71 5.4-5.29 5.69.42.36.78 1.07.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
+              </a>
+            </div>
+          </div>
+          <span class="project-card__ribbon">1st Prize — Innovation Day</span>
+          <h3>Agriculture Information Hub</h3>
+          <p>Award-winning web application delivering real-time agricultural updates, crop information and market trends to farmers.</p>
+          <div class="project-card__tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+
+        <article class="project-card project-card--cta" data-reveal>
+          <span class="project-card__icon">🔗</span>
+          <h3>More on GitHub</h3>
+          <p>Explore my repositories, experiments and ongoing work directly on GitHub.</p>
+          <a href="https://github.com/kaveenkumar2004" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Visit Profile</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section id="certifications" class="section">
+    <div class="section__inner">
+      <p class="section__eyebrow" data-reveal>credentials</p>
+      <h2 class="section__title" data-reveal>Certifications</h2>
+
+      <div class="cert-grid">
+        <div class="cert-card" data-reveal>
+          <div class="cert-card__badge">📡</div>
+          <h3>Internet of Things</h3>
+          <p class="cert-card__org">NPTEL</p>
+          <p>Completed with a score of 78%, gaining knowledge of connected devices, sensors and IoT applications.</p>
+        </div>
+
+        <div class="cert-card" data-reveal>
+          <div class="cert-card__badge">🌐</div>
+          <h3>Getting Started with Cisco Packet Tracer</h3>
+          <p class="cert-card__org">Cisco Networking Academy</p>
+          <p>Hands-on certification covering the fundamentals of network simulation and design with Packet Tracer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS ===== -->
+  <section id="achievements" class="section section--alt">
+    <div class="section__inner">
+      <p class="section__eyebrow" data-reveal>recognition</p>
+      <h2 class="section__title" data-reveal>Achievements &amp; Activities</h2>
+
+      <div class="achieve-grid">
+        <div class="achieve-card" data-reveal>
+          <div class="achieve-card__icon">🥇</div>
+          <h3>First Prize — Nandha's Innovation Day</h3>
+          <p>Won first prize for "Agriculture Information Hub," an innovative web application built with HTML, CSS and JavaScript delivering real-time agricultural updates, crop information and market trends to farmers.</p>
+        </div>
+
+        <div class="achieve-card" data-reveal>
+          <div class="achieve-card__icon">🤖</div>
+          <h3>Future Technology in Robotics &amp; AI</h3>
+          <p>Attended a seminar on "Future Technology in Robotics and Artificial Intelligence" at Nandha Arts and Science College, Erode.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section contact">
+    <div class="section__inner">
+      <p class="section__eyebrow" data-reveal>get in touch</p>
+      <h2 class="section__title" data-reveal>Let's build something together</h2>
+      <p class="section__sub" data-reveal>Have an opportunity, project or just want to say hi? My inbox is open.</p>
+
+      <div class="contact__grid">
+        <div class="contact__info" data-reveal>
+          <a href="mailto:kaveenkumar2612@gmail.com" class="contact__row">
+            <span class="contact__icon">✉️</span>
+            <span>
+              <strong>Email</strong>
+              <span>kaveenkumar2612@gmail.com</span>
+            </span>
+          </a>
+          <a href="tel:+918098154408" class="contact__row">
+            <span class="contact__icon">📱</span>
+            <span>
+              <strong>Phone</strong>
+              <span>+91 80981 54408</span>
+            </span>
+          </a>
+          <a href="https://github.com/kaveenkumar2004" target="_blank" rel="noopener" class="contact__row">
+            <span class="contact__icon">🐙</span>
+            <span>
+              <strong>GitHub</strong>
+              <span>github.com/kaveenkumar2004</span>
+            </span>
+          </a>
+          <a href="#" class="contact__row" id="linkedinRow">
+            <span class="contact__icon">💼</span>
+            <span>
+              <strong>LinkedIn</strong>
+              <span>Kaveen kumar</span>
+            </span>
+          </a>
+        </div>
+
+        <form class="contact__form" data-reveal id="contactForm">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your name">
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com">
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project or opportunity..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer__inner">
+    <a href="#home" class="nav__brand">
+      <span class="nav__brand-bracket">&lt;</span>Kaveen<span class="nav__brand-bracket">/&gt;</span>
+    </a>
+    <p class="footer__tag">Building clean software, one commit at a time.</p>
+
+    <div class="footer__socials">
+      <a href="https://github.com/kaveenkumar2004" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.71 5.4-5.29 5.69.42.36.78 1.07.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
+      </a>
+      <a href="mailto:kaveenkumar2612@gmail.com" aria-label="Email">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      </a>
+      <a href="#" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+      </a>
+    </div>
+
+    <p class="footer__copy">© <span id="year"></span> Kaveenkumar I. All rights reserved.</p>
+  </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
